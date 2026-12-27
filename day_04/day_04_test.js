@@ -1,0 +1,26 @@
+testEqual("part 1: one repeated color", PerilousPier_01("gggg"), 1);
+testEqual("part 1: full repeats", PerilousPier_01("obobob"), 2);
+testEqual("part 1: the last repeat is cut off", PerilousPier_01("gvygvyg"), 3);
+testEqual("part 1: nothing repeats", PerilousPier_01("royg"), 4);
+testEqual("part 1: only the last color is different", PerilousPier_01("yyyyb"), 5);
+testEqual("part 1: a shorter length that is not a divisor", PerilousPier_01("ro?r??"), 3);
+testEqual("part 1: colors conflict only through an illegible one", PerilousPier_01("r?o"), 3);
+testEqual("part 1: a longer list fits, but the shortest one wins", PerilousPier_01("?g?g"), 1);
+testEqual("part 1: all colors are illegible", PerilousPier_01("?????"), 1);
+testEqual("part 1: one color", PerilousPier_01("v"), 1);
+testEqual("part 1: sum of several barcodes", PerilousPier_01("gg\nob\n???\nroy"), 7);
+testEqual("part 1: equal barcodes are counted separately", PerilousPier_01("ob\nob"), 4);
+testEqual("part 1: Windows line endings", PerilousPier_01("ob\r\ngg\r\n"), 3);
+testEqual("part 1: empty lines", PerilousPier_01("ob\n\ngg\n\n"), 3);
+testEqual("part 1: empty input", PerilousPier_01(""), 0);
+
+testEqual("part 2: lines are one barcode", PerilousPier_02("ob\nob\no"), 2);
+testEqual("part 2: a repeat goes over the end of a line", PerilousPier_02("gv\nyg\nvy"), 3);
+testEqual("part 2: lines of different length", PerilousPier_02("r\no?r\n??"), 3);
+testEqual("part 2: conflict between two lines", PerilousPier_02("rrr\nrro"), 6);
+testEqual("part 2: all colors are illegible", PerilousPier_02("??\n???"), 1);
+testEqual("part 2: one line", PerilousPier_02("royg"), 4);
+testEqual("part 2: Windows line endings", PerilousPier_02("ob\r\nob\r\n"), 2);
+testEqual("part 2: long barcode", PerilousPier_02("roygbvv\n".repeat(3000)), 7);
+testEqual("part 2: long barcode without repeats", PerilousPier_02("r".repeat(20000) + "o"), 20001);
+testEqual("part 2: empty input", PerilousPier_02(""), 0);
