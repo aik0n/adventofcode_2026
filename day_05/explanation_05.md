@@ -44,7 +44,7 @@ Big O notation tells how the work grows when the input grows. Here `b` is the nu
 | Part 1 | O(b^p), here O(b³) | each press can give up to `b` times more numbers than the previous one |
 | Part 2 | O(v * b) | each of up to `v` numbers is checked once with each of `b` buttons |
 
-Memory is O(b^p) in part 1 and O(v + b) in part 2, for the reached numbers and the list of buttons. In part 2 `v` is 10000, so with 9 buttons there are at most 90000 presses to check.
+Memory is O(b^p) in part 1 and O(v + b) in part 2, for the reached numbers and the list of buttons. In part 2 `v` is 10000, so with 10 buttons there are at most 100000 presses to check.
 
 ## Edge cases
 
