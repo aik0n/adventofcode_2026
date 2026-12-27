@@ -1,0 +1,25 @@
+testEqual("part 1: smallest square", FoggyForest_01("##\n##"), 1);
+testEqual("part 1: trees inside and on the sides are not important", FoggyForest_01("###\n##.\n#.#"), 2);
+testEqual("part 1: full map 3 x 3", FoggyForest_01("###\n###\n###"), 5);
+testEqual("part 1: rectangle is not a square", FoggyForest_01("#..#\n#..#"), 0);
+testEqual("part 1: three corners are not enough", FoggyForest_01("#.#\n...\n#.."), 0);
+testEqual("part 1: rotated square is not counted", FoggyForest_01(".#.\n#.#\n.#."), 0);
+testEqual("part 1: square in the last row and column", FoggyForest_01("....\n....\n..##\n..##"), 1);
+testEqual("part 1: Windows line endings", FoggyForest_01("##\r\n##\r\n"), 1);
+testEqual("part 1: one tree", FoggyForest_01("#"), 0);
+testEqual("part 1: no trees", FoggyForest_01("...\n...\n..."), 0);
+testEqual("part 1: empty map", FoggyForest_01(""), 0);
+
+testEqual("part 2: not rotated square is counted once", FoggyForest_02("##\n##"), 1);
+testEqual("part 2: square rotated by 45 degrees", FoggyForest_02(".#.\n#.#\n.#."), 1);
+testEqual("part 2: square rotated to the right", FoggyForest_02(".#..\n...#\n#...\n..#."), 1);
+testEqual("part 2: square rotated to the left", FoggyForest_02("..#.\n#...\n...#\n.#.."), 1);
+testEqual("part 2: full map 3 x 3", FoggyForest_02("###\n###\n###"), 6);
+testEqual("part 2: full map 4 x 4", FoggyForest_02("####\n####\n####\n####"), 20);
+testEqual("part 2: rectangle is not a square", FoggyForest_02("#..#\n#..#"), 0);
+testEqual("part 2: rhombus is not a square", FoggyForest_02("..#..\n#...#\n..#.."), 0);
+testEqual("part 2: corners outside of the map", FoggyForest_02("#.#\n.#."), 0);
+testEqual("part 2: Windows line endings", FoggyForest_02(".#.\r\n#.#\r\n.#.\r\n"), 1);
+testEqual("part 2: one tree", FoggyForest_02("#"), 0);
+testEqual("part 2: no trees", FoggyForest_02("...\n...\n..."), 0);
+testEqual("part 2: empty map", FoggyForest_02(""), 0);
