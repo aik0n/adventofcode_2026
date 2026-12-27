@@ -1,0 +1,6 @@
+node_modules/
+
+# Advent of Code asks not to publish puzzle texts and inputs:
+# https://adventofcode.com/about
+day_*/description_*.txt
+day_*/input*.txt
