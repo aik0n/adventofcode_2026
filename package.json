@@ -1,0 +1,12 @@
+{
+  "name": "adventofcode_2026",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Advent of Code Puzzles 2026",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
