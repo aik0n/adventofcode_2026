@@ -29,7 +29,7 @@ Advent of Code [asks](https://adventofcode.com/about) not to publish puzzle text
 | Day | Part 1 | Part 2 | Explanation |
 | --- | --- | --- | --- |
 | [1](https://adventofcode.com/2026/day/1) | [done](day_01/day_01_1.js) | [done](day_01/day_01_2.js) | [read](day_01/explanation_01.md) |
-| [2](https://adventofcode.com/2026/day/2) | | | |
+| [2](https://adventofcode.com/2026/day/2) | [done](day_02/day_02_1.js) | [done](day_02/day_02_2.js) | [read](day_02/explanation_02.md) |
 | [3](https://adventofcode.com/2026/day/3) | | | |
 | [4](https://adventofcode.com/2026/day/4) | | | |
 | [5](https://adventofcode.com/2026/day/5) | | | |
