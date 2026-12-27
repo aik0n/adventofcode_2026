@@ -14,17 +14,6 @@ The solutions are plain JavaScript and run in a browser. There is nothing to ins
 
 Advent of Code [asks](https://adventofcode.com/about) not to publish puzzle texts and inputs, so Git ignores them. To run a solution, save your own input as `day_XX/input.txt`.
 
-## Files of a day
-
-| File | In Git | Content |
-| --- | --- | --- |
-| `day_01_1.js`, `day_01_2.js` | yes | solutions of part 1 and part 2 |
-| `day_01_test.js` | yes | tests |
-| `explanation_01.md` | yes | chosen approach, the reasons for it and its complexity (Big O) |
-| `description_01_1.txt`, `description_01_2.txt` | no | puzzle texts |
-| `description_input_01.txt` | no | example input |
-| `input.txt` | no | personal input |
-
 ## Shared files
 
 | File | Content |
