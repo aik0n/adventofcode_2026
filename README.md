@@ -34,7 +34,7 @@ Advent of Code [asks](https://adventofcode.com/about) not to publish puzzle text
 | [4](https://adventofcode.com/2026/day/4) | [done](day_04/day_04_1.js) | [done](day_04/day_04_2.js) | [read](day_04/explanation_04.md) |
 | [5](https://adventofcode.com/2026/day/5) | [done](day_05/day_05_1.js) | [done](day_05/day_05_2.js) | [read](day_05/explanation_05.md) |
 | [6](https://adventofcode.com/2026/day/6) | [done](day_06/day_06_1.js) | [done](day_06/day_06_2.js) | [read](day_06/explanation_06.md) |
-| [7](https://adventofcode.com/2026/day/7) | | | |
+| [7](https://adventofcode.com/2026/day/7) | [done](day_07/day_07_1.js) | [done](day_07/day_07_2.js) | [read](day_07/explanation_07.md) |
 | [8](https://adventofcode.com/2026/day/8) | | | |
 | [9](https://adventofcode.com/2026/day/9) | | | |
 | [10](https://adventofcode.com/2026/day/10) | | | |
